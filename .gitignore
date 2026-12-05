@@ -2,3 +2,6 @@
 supabase/.temp/
 
 .DS_Store
+
+# the sample pack's source folder — the site ships samples/glass-fields-lite.zip, built from it
+Glass Fields Lite (free)/
